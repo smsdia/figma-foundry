@@ -1,0 +1,23 @@
+# 의존성과 빌드 결과물
+node_modules/
+dist/
+
+# 로그와 캐시
+*.log
+npm-debug.log*
+*.tsbuildinfo
+.eslintcache
+coverage/
+
+# 환경 변수와 비밀 값
+.env
+.env.*
+
+# 편집기와 운영체제 파일
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
